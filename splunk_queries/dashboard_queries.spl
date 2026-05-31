@@ -1,0 +1,11 @@
+| search index=*
+| stats count
+
+| search index=* (failed OR failure OR invalid)
+| stats count
+
+| search index=*
+| timechart count span=1h
+
+| search index=* sourcetype=syslog
+| top limit=10 host

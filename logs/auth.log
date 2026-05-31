@@ -1,0 +1,124 @@
+Mar 25 12:00:59 metasploitable sshd[4000]: Server listening on :: port 22.
+Mar 25 12:00:59 metasploitable sshd[4000]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Mar 25 12:02:50 metasploitable login[4569]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Apr 17 02:28:48 metasploitable sshd[3973]: Server listening on :: port 22.
+Apr 17 02:28:49 metasploitable sshd[3973]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Apr 17 02:29:17 metasploitable login[4540]: pam_unix(login:auth): check pass; user unknown
+Apr 17 02:29:17 metasploitable login[4540]: pam_unix(login:auth): authentication failure; logname=LOGIN uid=0 euid=0 tty=tty1 ruser= rhost= 
+Apr 17 02:29:19 metasploitable login[4540]: FAILED LOGIN (1) on 'tty1' FOR `UNKNOWN', User not known to the underlying authentication module
+Apr 17 02:29:27 metasploitable login[4540]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Apr 17 02:33:37 metasploitable sshd[4663]: Did not receive identification string from 10.0.2.15
+Apr 17 02:33:37 metasploitable rshd[4671]: Connection from 10.0.2.15 on illegal port
+Apr 17 02:33:43 metasploitable rlogind[4673]: Connection from 10.0.2.15 on illegal port
+Apr 17 02:33:43 metasploitable rlogind[4693]: Connection from 10.0.2.15 on illegal port
+Apr 17 02:33:43 metasploitable rlogind[4703]: Connection from 10.0.2.15 on illegal port
+Apr 17 02:33:43 metasploitable rlogind[4704]: Connection from 10.0.2.15 on illegal port
+Apr 17 02:33:48 metasploitable rshd[4706]: Connection from 10.0.2.15 on illegal port
+Apr 17 02:39:01 metasploitable CRON[4728]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 17 02:39:01 metasploitable CRON[4728]: pam_unix(cron:session): session closed for user root
+Apr 18 10:47:25 metasploitable sshd[3962]: Server listening on :: port 22.
+Apr 18 10:47:25 metasploitable sshd[3962]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Apr 18 10:48:00 metasploitable login[4530]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Apr 18 10:54:16 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/bin/su
+Apr 18 10:54:16 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Apr 18 10:54:16 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Apr 18 10:54:16 metasploitable su[4642]: Successful su for root by root
+Apr 18 10:54:16 metasploitable su[4642]: + tty1 root:root
+Apr 18 10:54:16 metasploitable su[4642]: pam_unix(su:session): session opened for user root by msfadmin(uid=0)
+Apr 18 11:09:01 metasploitable CRON[4725]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 18 11:09:01 metasploitable CRON[4725]: pam_unix(cron:session): session closed for user root
+Apr 18 11:17:01 metasploitable CRON[4753]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 18 11:17:01 metasploitable CRON[4753]: pam_unix(cron:session): session closed for user root
+Apr 18 11:20:08 metasploitable sshd[4765]: Did not receive identification string from 192.168.56.102
+Apr 18 11:20:09 metasploitable rlogind[4774]: Connection from 192.168.56.102 on illegal port
+Apr 18 11:20:14 metasploitable sshd[4793]: Did not receive identification string from 192.168.56.102
+Apr 18 11:20:20 metasploitable rlogind[4801]: Connection from 192.168.56.102 on illegal port
+Apr 18 11:25:25 metasploitable sshd[4832]: Did not receive identification string from 192.168.56.102
+Apr 18 11:25:26 metasploitable rlogind[4843]: Connection from 192.168.56.102 on illegal port
+Apr 18 11:39:01 metasploitable CRON[4900]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 18 11:39:01 metasploitable CRON[4900]: pam_unix(cron:session): session closed for user root
+Apr 18 12:09:01 metasploitable CRON[5025]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 18 12:09:01 metasploitable CRON[5025]: pam_unix(cron:session): session closed for user root
+Apr 18 12:17:01 metasploitable CRON[5055]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 18 12:17:01 metasploitable CRON[5055]: pam_unix(cron:session): session closed for user root
+Apr 18 12:23:21 metasploitable sshd[3961]: Server listening on :: port 22.
+Apr 18 12:23:21 metasploitable sshd[3961]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Apr 18 12:23:56 metasploitable login[4529]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Apr 18 12:39:01 metasploitable CRON[4656]: pam_unix(cron:session): session opened for user root by (uid=0)
+Apr 18 12:39:01 metasploitable CRON[4656]: pam_unix(cron:session): session closed for user root
+May 26 00:11:07 metasploitable sshd[3991]: Server listening on :: port 22.
+May 26 00:11:07 metasploitable sshd[3991]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+May 26 00:11:39 metasploitable login[4555]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+May 26 00:17:01 metasploitable CRON[4666]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 00:17:01 metasploitable CRON[4666]: pam_unix(cron:session): session closed for user root
+May 26 00:39:01 metasploitable CRON[4716]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 00:39:01 metasploitable CRON[4716]: pam_unix(cron:session): session closed for user root
+May 26 01:09:01 metasploitable CRON[4796]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 01:09:01 metasploitable CRON[4796]: pam_unix(cron:session): session closed for user root
+May 26 01:09:46 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/nano /etc/syslog.conf
+May 26 01:09:46 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:09:46 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 01:11:03 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/sysklogd restart
+May 26 01:11:03 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:11:03 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 01:11:07 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/sysklogd restart
+May 26 01:11:08 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:11:08 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 01:14:51 metasploitable sshd[3994]: Server listening on :: port 22.
+May 26 01:14:51 metasploitable sshd[3994]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+May 26 01:15:06 metasploitable login[4560]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+May 26 01:17:01 metasploitable CRON[4662]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 01:17:01 metasploitable CRON[4662]: pam_unix(cron:session): session closed for user root
+May 26 01:19:37 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/nano /etc/syslog.conf
+May 26 01:19:37 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:19:37 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 01:22:32 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/sysklogd restart
+May 26 01:22:32 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:22:32 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 01:29:22 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/sysklogd restart
+May 26 01:39:01 metasploitable CRON[4780]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 01:39:01 metasploitable CRON[4780]: pam_unix(cron:session): session closed for user root
+May 26 01:51:04 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/nano /etc/default/syslogd
+May 26 01:51:04 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:51:04 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 01:51:45 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/sysklogd restart
+May 26 01:51:45 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 01:51:45 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 26 02:09:01 metasploitable CRON[4893]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 02:09:01 metasploitable CRON[4893]: pam_unix(cron:session): session closed for user root
+May 26 02:17:01 metasploitable CRON[4925]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 26 02:17:01 metasploitable CRON[4925]: pam_unix(cron:session): session closed for user root
+May 26 02:20:38 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/nano auth.log
+May 26 02:20:38 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 26 02:20:38 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 28 23:03:54 metasploitable sshd[3996]: Server listening on :: port 22.
+May 28 23:03:54 metasploitable sshd[3996]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+May 28 23:04:10 metasploitable login[4564]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+May 28 23:09:01 metasploitable CRON[4670]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 28 23:09:01 metasploitable CRON[4670]: pam_unix(cron:session): session closed for user root
+May 28 23:17:01 metasploitable CRON[4700]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 28 23:17:01 metasploitable CRON[4700]: pam_unix(cron:session): session closed for user root
+May 30 07:44:36 metasploitable sshd[3989]: Server listening on :: port 22.
+May 30 07:44:36 metasploitable sshd[3989]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+May 30 07:44:52 metasploitable login[4550]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+May 30 07:47:36 metasploitable sshd[4657]: Did not receive identification string from 192.168.56.103
+May 30 07:47:42 metasploitable rlogind[4667]: Connection from 192.168.56.103 on illegal port
+May 30 08:09:01 metasploitable CRON[4749]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 30 08:09:01 metasploitable CRON[4749]: pam_unix(cron:session): session closed for user root
+May 30 08:17:01 metasploitable CRON[4789]: pam_unix(cron:session): session opened for user root by (uid=0)
+May 30 08:17:01 metasploitable CRON[4789]: pam_unix(cron:session): session closed for user root
+May 30 08:21:01 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/sysklogd restart
+May 30 08:21:01 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+May 30 08:21:01 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+May 30 08:43:41 metasploitable sshd[3994]: Server listening on :: port 22.
+May 30 08:43:41 metasploitable sshd[3994]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+May 30 08:44:04 metasploitable login[4561]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+May 30 08:46:46 metasploitable sshd[4663]: Did not receive identification string from 192.168.56.103
+May 30 08:46:52 metasploitable rlogind[4673]: Connection from 192.168.56.103 on illegal port
+May 30 08:46:52 metasploitable rlogind[4689]: Connection from 192.168.56.103 on illegal port
+May 30 09:08:59 metasploitable sshd[3990]: Server listening on :: port 22.
+May 30 09:08:59 metasploitable sshd[3990]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+May 30 09:09:52 metasploitable login[4556]: pam_unix(login:auth): check pass; user unknown
+May 30 09:09:52 metasploitable login[4556]: pam_unix(login:auth): authentication failure; logname=LOGIN uid=0 euid=0 tty=tty1 ruser= rhost= 
+May 30 09:09:54 metasploitable login[4556]: FAILED LOGIN (1) on 'tty1' FOR `UNKNOWN', User not known to the underlying authentication module
+May 30 09:10:04 metasploitable login[4556]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)

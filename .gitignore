@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Sensitive files
+*.key
+*.pem
+.env
+passwords.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs 
+# *.log

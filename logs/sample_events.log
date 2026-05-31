@@ -1,0 +1,9 @@
+# Sample Splunk ingested events from Metasploitable 2
+# Total events ingested: 4673
+# Failed/error events: 34
+# Source: udp:514 | Sourcetype: syslog | Host: 192.168.56.101
+
+May 30 18:52:18 192.168.56.101 login[4556]: FAILED LOGIN (1) on 'tty1' FOR 'UNKNOWN'
+May 30 18:52:18 192.168.56.101 pam_unix(login:auth): authentication failure
+May 30 18:52:18 192.168.56.101 kernel: PM: Resume from disk failed.
+May 30 18:52:18 192.168.56.101 kernel: Failure registering capabilities with primary security module.
